@@ -1,0 +1,6 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# model weights belong in ComfyUI's model_patches folder, never in the pack
+*.safetensors
